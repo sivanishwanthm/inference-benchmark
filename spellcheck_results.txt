@@ -1,0 +1,664 @@
+error: spellcheck(Hunspell)
+   --> /app/CONTRIBUTING.md:10
+    |
+ 10 | ..icense Agreement](https://cla.developers.google.com/about) (CLA).
+    |                                                               ^^^
+    | - CAL, CL, CA, LA, CLAN, COLA, CLAD, or one of 9 others
+    |
+    |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+   --> /app/CONTRIBUTING.md:15
+    |
+ 15 | ..r current employer have already signed the Google CLA (even if it
+    |                                                     ^^^
+    | - CAL, CL, CA, LA, CLAN, COLA, CLAD, or one of 9 others
+    |
+    |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+  --> /app/analysis/README.md:3
+   |
+ 3 | ..vs throughput curve based on the json files in the results folder.
+   |                                    ^^^^
+   | - son, j son, or soon
+   |
+   |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+   --> /app/analysis/README.md:10
+    |
+ 10 | ..ce pricing to get a chart with $ per million output tokens in a..
+    |                                  ^
+    |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+  --> /app/datasets/README.md:3
+   |
+ 3 | ..s script loads Hugging Face datasets, extracts "prompt → respons..
+   |                               ^^^^^^^^
+   | - data sets, data-sets, databases, database, or assets
+   |
+   |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+  --> /app/datasets/README.md:3
+   |
+ 3 | ..ace datasets, extracts "prompt → response" pairs as pretty-prin..
+   |                                  ^
+   |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+  --> /app/datasets/README.md:3
+   |
+ 3 | ..onse" pairs as pretty-printed JSON, and (optionally) computes to..
+   |                                 ^^^^
+   | - SON, J SON, JON, JASON, or JONSON
+   |
+   |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+  --> /app/datasets/README.md:9
+   |
+ 9 | - **Conversation JSON**
+   |                  ^^^^
+   | - SON, J SON, JON, JASON, or JONSON
+   |
+   |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+   --> /app/datasets/README.md:20
+    |
+ 20 | - Python 3.7+
+    |             ^
+    |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+   --> /app/datasets/README.md:35
+    |
+ 35 | * `--tokenizer` –
+    |                 ^
+    |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+   --> /app/datasets/README.md:35
+    |
+ 35 | ..– Hugging Face model for AutoTokenizer (default: meta-llama/Lla..
+    |                            ^^^^^^^^^^^^^
+    | - Autoworker
+    |
+    |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+   --> /app/datasets/README.md:36
+    |
+ 36 | * `--max_samples` –
+    |                   ^
+    |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+   --> /app/datasets/README.md:36
+    |
+ 36 | ..les` – only process up to N examples per dataset (default: 90000)
+    |                                            ^^^^^^^
+    | - data set, data-set, or database
+    |
+    |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+   --> /app/datasets/README.md:37
+    |
+ 37 | * `--hf_token` – your Hugging Face CLI token (to access private datasets)
+    |                ^
+    |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+   --> /app/datasets/README.md:37
+    |
+ 37 | * `--hf_token` – your Hugging Face CLI token (to access private datasets)
+    |                                    ^^^
+    | - CL, CLII, CLIP, CLVI, CHI, ELI, ALI, or one of 5 others
+    |
+    |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+   --> /app/datasets/README.md:37
+    |
+ 37 | * `--hf_token` – your Hugging Face CLI token (to access private datasets)
+    |                                                                 ^^^^^^^^
+    | - data sets, data-sets, databases, database, or assets
+    |
+    |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+   --> /app/datasets/README.md:38
+    |
+ 38 | * `--count_tokens` –
+    |                    ^
+    |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+   --> /app/datasets/README.md:38
+    |
+ 38 | ..okens` – enable token counting, CSV stats, and histogram plotting
+    |                                   ^^^
+    | - CS or CS V
+    |
+    |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+   --> /app/datasets/README.md:39
+    |
+ 39 | * `--dataset_configs` –
+    |                       ^
+    |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+   --> /app/datasets/README.md:39
+    |
+ 39 | * `--dataset_configs` – dataset
+    |                         ^^^^^^^
+    | - data set, data-set, or database
+    |
+    |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+   --> /app/datasets/README.md:39
+    |
+ 39 | ..nfigurations in format: "dataset_name,config,input_text_prefix..
+    |                            ^^^^^^^^^^^^
+    | - database
+    |
+    |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+   --> /app/datasets/README.md:39
+    |
+ 39 | ..ns in format: "dataset_name,config,input_text_prefix,input_col..
+    |                               ^^^^^^
+    | - con fig, con-fig, or configure
+    |
+    |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+   --> /app/datasets/README.md:39
+    |
+ 39 | ..: "dataset_name,config,input_text_prefix,input_column,output_co..
+    |                          ^^^^^^^^^^^^^^^^^
+    |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+   --> /app/datasets/README.md:39
+    |
+ 39 | ..dataset_name,config,input_text_prefix,input_column,output_column"
+    |                                         ^^^^^^^^^^^^
+    | - columnist
+    |
+    |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+   --> /app/datasets/README.md:39
+    |
+ 39 | ..dataset_name,config,input_text_prefix,input_column,output_column"
+    |                                                      ^^^^^^^^^^^^^
+    | - outputting
+    |
+    |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+   --> /app/datasets/README.md:40
+    |
+ 40 |   * Use "None" for input_text_prefix if none is needed
+    |                    ^^^^^^^^^^^^^^^^^
+    |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+   --> /app/datasets/README.md:41
+    |
+ 41 | ..cape sequences are supported: "\n" for newline, "\t" for tab, "..
+    |                                  ^
+    |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+   --> /app/datasets/README.md:41
+    |
+ 41 | .. supported: "\n" for newline, "\t" for tab, "\r" for carriage r..
+    |                                  ^
+    |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+   --> /app/datasets/README.md:41
+    |
+ 41 | ..pported: "\n" for newline, "\t" for tab, "\r" for carriage return
+    |                                             ^
+    |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+   --> /app/datasets/README.md:42
+    |
+ 42 |   * Default: "FiscalNote
+    |               ^^^^^^^^^^
+    | - Fiscal Note, Fiscal-note, or Confiscate
+    |
+    |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+   --> /app/datasets/README.md:42
+    |
+ 42 |   * Default: "FiscalNote/billsum
+    |                          ^^^^^^^
+    | - bill sum, bill-sum, bills um, bills-um, or umbilicus
+    |
+    |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+   --> /app/datasets/README.md:42
+    |
+ 42 | ..billsum,default,Summarize text:\n,text,summary" and "BAAI/Infin..
+    |                                  ^
+    |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+   --> /app/datasets/README.md:42
+    |
+ 42 | ..e text:\n,text,summary" and "BAAI/Infinity-Instruct,Gen,None,i..
+    |                                ^^^^
+    | - BAA, BAAS, BANI, BAA I, BAAL, or BALI
+    |
+    |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+   --> /app/datasets/README.md:46
+    |
+ 46 | * Generate conversation JSON with default datasets
+    |                         ^^^^
+    | - SON, J SON, JON, JASON, or JONSON
+    |
+    |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+   --> /app/datasets/README.md:46
+    |
+ 46 | * Generate conversation JSON with default datasets
+    |                                           ^^^^^^^^
+    | - data sets, data-sets, databases, database, or assets
+    |
+    |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+   --> /app/datasets/README.md:51
+    |
+ 51 | * Compute token stats with a custom tokenizer
+    |                                     ^^^^^^^^^
+    | - tokenism
+    |
+    |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+   --> /app/datasets/README.md:59
+    |
+ 59 | * Process custom datasets with special prefixes
+    |                  ^^^^^^^^
+    | - data sets, data-sets, databases, database, or assets
+    |
+    |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+  --> /app/README.md:3
+   |
+ 3 | A model server agnostic inference benchmarking tool that can be used to
+   |                                   ^^^^^^^^^^^^
+   | - bench marking, bench-marking, or benchmark
+   |
+   |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+  --> /app/README.md:4
+   |
+ 4 | benchmark LLMs
+   |           ^^^^
+   | - Ll Ms, LL Ms, LL-Ms, Elms, Lams, Alms, Ll-ms, or one of 1 others
+   |
+   |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+  --> /app/README.md:4
+   |
+ 4 | ..unning on different infrastructure like GPUs and TPUs. It can also
+   |                                           ^^^^
+   | - G Pus, GPU, GP's, GPU s, Pus, Pugs, Gnus, or one of 4 others
+   |
+   |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+  --> /app/README.md:4
+   |
+ 4 | ..unning on different infrastructure like GPUs and TPUs. It can also
+   |                                                    ^^^^
+   | - T Pus, Pus, Puts, Taus, Opus, or Thus
+   |
+   |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+  --> /app/README.md:5
+   |
+ 5 | be run on a GKE cluster as a container.
+   |             ^^^
+   | - KEG, GEE, EKE, IKE, GK, GE, GK E, or one of 1 others
+   |
+   |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+  --> /app/README.md:9
+   |
+ 9 | 1. Create a python virtualenv.
+   |                    ^^^^^^^^^^
+   | - virtual
+   |
+   |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+   --> /app/README.md:17
+    |
+ 17 | 3. Set your huggingface token as an enviornment variable
+    |             ^^^^^^^^^^^
+    | - hugging face, hugging-face, or hugging
+    |
+    |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+   --> /app/README.md:17
+    |
+ 17 | 3. Set your huggingface token as an enviornment variable
+    |                                     ^^^^^^^^^^^
+    | - environment or internment
+    |
+    |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+   --> /app/README.md:23
+    |
+ 23 | 4. Download the ShareGPT dataset.
+    |                 ^^^^^^^^
+    | - Shareware
+    |
+    |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+   --> /app/README.md:23
+    |
+ 23 | 4. Download the ShareGPT dataset.
+    |                          ^^^^^^^
+    | - data set, data-set, or database
+    |
+    |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+   --> /app/README.md:29
+    |
+ 29 | ..AAI/Infinity-Instruct) and [billsum](https://huggingface.co/dat..
+    |                               ^^^^^^^
+    | - bill sum, bill-sum, bills um, bills-um, or umbilicus
+    |
+    |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+   --> /app/README.md:29
+    |
+ 29 | ..(https://huggingface.co/datasets/FiscalNote/billsum) datasets run
+    |                                                        ^^^^^^^^
+    | - data sets, data-sets, databases, database, or assets
+    |
+    |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+   --> /app/README.md:36
+    |
+ 36 | 6. Run the benchmarking script directly with a specific request rate.
+    |            ^^^^^^^^^^^^
+    | - bench marking, bench-marking, or benchmark
+    |
+    |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+   --> /app/README.md:49
+    |
+ 49 | ## Run on a Kubernetes cluster
+    |             ^^^^^^^^^^
+    | - Rubbernecks
+    |
+    |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+   --> /app/README.md:57
+    |
+ 57 | 2. [Optional] For Inifinity-Instruct and billsum datasets run
+    |                                          ^^^^^^^
+    | - bill sum, bill-sum, bills um, bills-um, or umbilicus
+    |
+    |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+   --> /app/README.md:57
+    |
+ 57 | 2. [Optional] For Inifinity-Instruct and billsum datasets run
+    |                                                  ^^^^^^^^
+    | - data sets, data-sets, databases, database, or assets
+    |
+    |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+   --> /app/README.md:64
+    |
+ 64 | ..a container to run the benchmark directly on a Kubernetes cluster
+    |                                                  ^^^^^^^^^^
+    | - Rubbernecks
+    |
+    |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+   --> /app/README.md:65
+    |
+ 65 | using the specified Dockerfile.
+    |                     ^^^^^^^^^^
+    | - Docker file, Docker-file, or Dockworker
+    |
+    |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+   --> /app/README.md:78
+    |
+ 78 | ..ge name in deploy/deployment.yaml to `us-central1-docker.pkg.d..
+    |                                ^^^^
+    | - yam, yams, yawl, ya ml, ya-ml, or yam l
+    |
+    |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+   --> /app/README.md:86
+    |
+ 86 | 6. Get the benchmarking data by looking at the logs of the deployment.
+    |            ^^^^^^^^^^^^
+    | - bench marking, bench-marking, or benchmark
+    |
+    |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+   --> /app/README.md:93
+    |
+ 93 | If you specify a GCS
+    |                  ^^^
+    | - GS, CS, GAS, G CS, GUS, or G'S
+    |
+    |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+    --> /app/README.md:100
+     |
+ 100 | 9. Delete the benchmarking deployment.
+     |               ^^^^^^^^^^^^
+     | - bench marking, bench-marking, or benchmark
+     |
+     |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+    --> /app/README.md:108
+     |
+ 108 | ..are the set of flags the benchmarking script takes in. These a..
+     |                            ^^^^^^^^^^^^
+     | - bench marking, bench-marking, or benchmark
+     |
+     |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+    --> /app/README.md:114
+     |
+ 114 |     * Description: Specifies the backend model server to benchmark.
+     |                                  ^^^^^^^
+     | - backed, back end, back-end, or backhand
+     |
+     |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+    --> /app/README.md:133
+     |
+ 133 | ..* Description: Path to the dataset. The default dataset used ..
+     |                              ^^^^^^^
+     | - data set, data-set, or database
+     |
+     |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+    --> /app/README.md:133
+     |
+ 133 | ..o the dataset. The default dataset used is ShareGPT from Hugg..
+     |                              ^^^^^^^
+     | - data set, data-set, or database
+     |
+     |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+    --> /app/README.md:133
+     |
+ 133 | .. dataset. The default dataset used is ShareGPT from HuggingFace.
+     |                                         ^^^^^^^^
+     | - Shareware
+     |
+     |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+    --> /app/README.md:133
+     |
+ 133 | .. dataset. The default dataset used is ShareGPT from HuggingFace.
+     |                                                       ^^^^^^^^^^^
+     | - Hugging Face, Hugging-face, or Hugging
+     |
+     |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+    --> /app/README.md:140
+     |
+ 140 | .. proportions for the models, e.g. '0.9,0.1'. Sum must equal 1.0.
+     |                                      ^^^^^^^^^
+     |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+    --> /app/README.md:143
+     |
+ 143 | ..cription: Whether to stream the request. Needed for TTFT metric.
+     |                                                       ^^^^
+     | - TUFT or TAFT
+     |
+     |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+    --> /app/README.md:151
+     |
+ 151 | ..tion: Name or path of the tokenizer. You can specify the mode..
+     |                             ^^^^^^^^^
+     | - tokenism
+     |
+     |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+    --> /app/README.md:151
+     |
+ 151 | .. specify the model ID in HuggingFace for the tokenizer of a m..
+     |                            ^^^^^^^^^^^
+     | - Hugging Face, Hugging-face, or Hugging
+     |
+     |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+    --> /app/README.md:151
+     |
+ 151 | ..pecify the model ID in HuggingFace for the tokenizer of a model.
+     |                                              ^^^^^^^^^
+     | - tokenism
+     |
+     |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+    --> /app/README.md:159
+     |
+ 159 | ..imum number of input tokens for filtering the benchmark dataset.
+     |                                                           ^^^^^^^
+     | - data set, data-set, or database
+     |
+     |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+    --> /app/README.md:170
+     |
+ 170 |     * Description: Whether to save benchmark results to a json file.
+     |                                                           ^^^^
+     | - son, j son, or soon
+     |
+     |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+    --> /app/README.md:178
+     |
+ 178 | ..put-bucket for uploading the JSON results. This argument requi..
+     |                                ^^^^
+     | - SON, J SON, JON, JASON, or JONSON
+     |
+     |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+    --> /app/README.md:178
+     |
+ 178 | ..root of the bucket. If the filepath doesnt exist, it will be c..
+     |                              ^^^^^^^^
+     | - file path, file-path, or telepathic
+     |
+     |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+    --> /app/README.md:178
+     |
+ 178 | ..the bucket. If the filepath doesnt exist, it will be created f..
+     |                               ^^^^^^
+     | - doesn't or doeskin
+     |
+     |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+    --> /app/README.md:181
+     |
+ 181 | .. * Description: Additional metadata about the workload. Should..
+     |                              ^^^^^^^^
+     | - meta data, meta-data, or metatarsal
+     |
+     |   Possible spelling mistake found.
+
+error: spellcheck(Hunspell)
+    --> /app/README.md:188
+     |
+ 188 |     * Description: namespace
+     |                    ^^^^^^^^^
+     | - name space, name-space, names pace, names-pace, or spacemen
+     |
+     |   Possible spelling mistake found.
+
+[?25h
